@@ -3,17 +3,17 @@
 int main()
 {
     int a[100], n, i, max, min;
-    int *p = a;              // p tro den phan tu dau tien cua mang
+    int *p = a;            
 
     printf("Nhap n (1 den 100): ");
     scanf("%d", &n);
 
     for (i = 0; i < n; i++) {
         printf("Nhap so thu %d: ", i + 1);
-        scanf("%d", p + i);  // p + i la dia chi cua a[i]
+        scanf("%d", p + i);
     }
 
-    max = *p;                // *p la gia tri cua a[0]
+    max = *p;               
     min = *p;
 
     for (i = 1; i < n; i++) {
